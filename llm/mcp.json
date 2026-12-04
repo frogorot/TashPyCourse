@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    	"MyServer": {
+      "command": "python",
+      "args": ["server.py"]
+    }
+  }
+}

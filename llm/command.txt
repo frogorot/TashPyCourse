@@ -1,0 +1,1 @@
+llama server -m C:\\Users\\asus\\Downloads\\LFM3-Omni-2B-Q8_0.gguf --mmproj C:\\Users\\asus\\Downloads\\mmproj-LFM3-Omni-2B-Q8_0.gguf --mcp-servers-config mcp.json --jinja
